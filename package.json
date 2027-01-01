@@ -1,0 +1,7 @@
+{
+  "name":"@local/timeline-pies", "version":"1.7.1", "private":true, "type":"module",
+  "description":"Timeline group progress rings, task icons and planning preferences",
+  "exports":{".":"./index.js","./client":"./client.js","./locale/*.json":"./locale/*.json","./icon":"./icon.svg"},
+  "files":["index.js","planning.md","client.js","locale/*.json","icon.svg","cordis.patch.yml"],
+  "dsh":{"bundle":{"patch":"./cordis.patch.yml"},"client":{"platform":"web","immediately":true,"inject":[]}}
+}

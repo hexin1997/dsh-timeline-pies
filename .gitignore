@@ -1,0 +1,8 @@
+/dist/
+/previews/
+/node_modules/
+*.tgz
+.env*
+*.log
+Thumbs.db
+.DS_Store
