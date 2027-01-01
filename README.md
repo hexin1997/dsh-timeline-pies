@@ -4,7 +4,7 @@
 
 为 DeepSeek Harness（DSH）时间线提供两项增强：给 Agent 一套按需建树规则，减少简单请求产生的零碎计划；把父任务进度和子任务状态分别放在右侧圆环和左侧图标里，让窄侧栏也能读清任务标题。
 
-**[下载 v1.7.1 安装包](https://github.com/hexin1997/dsh-timeline-pies/releases/download/v1.7.1/local-timeline-pies-1.7.1.tgz)** · [安装步骤](#安装) · [所有版本](https://github.com/hexin1997/dsh-timeline-pies/releases) · [反馈问题](https://github.com/hexin1997/dsh-timeline-pies/issues)
+**[推荐：直接发给 DSH 安装](#安装)** · [手动下载 v1.7.1](https://github.com/hexin1997/dsh-timeline-pies/releases/download/v1.7.1/local-timeline-pies-1.7.1.tgz) · [所有版本](https://github.com/hexin1997/dsh-timeline-pies/releases) · [反馈问题](https://github.com/hexin1997/dsh-timeline-pies/issues)
 
 > ⭐ 如果这个插件让你的任务树更好读了，欢迎在[项目主页](https://github.com/hexin1997/dsh-timeline-pies)右上角点个 **Star**，让更多 DSH 用户发现它！
 
@@ -59,7 +59,19 @@
 
 ## 安装
 
-### 方式一：直接安装发布包
+### 方式一：直接发给 DSH 安装（推荐）
+
+**复制下面这段话，粘贴到 DSH 对话框里发送即可。** 不用自己下载安装包，也不用打开终端。
+
+```text
+请帮我安装并启用「任务树实时圆饼」插件：
+https://github.com/hexin1997/dsh-timeline-pies
+请从 Releases 下载最新版 .tgz 安装包，用 DSH 插件管理器安装，并确认官方「时间线」和这个插件都已启用。
+```
+
+如果弹出授权提示，核对仓库和安装内容后再确认。已经下载了 `.tgz`？也可以把安装包拖进 DSH 对话框，发送「请帮我安装并启用这个 DSH 插件」。如果当前会话不支持附件或插件管理，改用方式二。
+
+### 方式二：手动安装发布包
 
 1. 在 DSH 的「插件」中启用官方 **时间线（Timeline）**。
 2. 从 [发布页](https://github.com/hexin1997/dsh-timeline-pies/releases/latest) 的 **Assets（附件）** 下载名称以 `.tgz` 结尾的安装包，无需解压。不要选 GitHub 自动生成的 `Source code` 源码压缩包。
@@ -73,7 +85,7 @@
 
 也可以下载源码并解压，在添加插件时填写包含 `package.json` 的目录绝对路径。若以链接方式安装，请保留该目录。
 
-### 方式二：从 DSH「发现」添加作者索引
+### 方式三：从 DSH「发现」添加作者索引
 
 已启用官方「时间线」和实验性「自定义插件索引」时，可在 **插件 → 发现 → 添加索引源** 中粘贴：
 
@@ -81,7 +93,7 @@
 https://raw.githubusercontent.com/hexin1997/dsh-timeline-pies/main/index.json
 ```
 
-搜索「任务树实时圆饼」，核对作者 `hexin1997`、版本和 Git 来源后安装。此索引由作者维护，仅包含本插件，不代表官方或社区市场审核通过。两种方式任选其一即可。
+搜索「任务树实时圆饼」，核对作者 `hexin1997`、版本和 Git 来源后安装。此索引由作者维护，仅包含本插件，不代表官方或社区市场审核通过。三种方式任选其一即可。
 
 **快速试用**：在新会话里发送「请创建一棵演示任务树，父任务下放三个等权子任务，分别设为已完成、进行中 50% 和待执行，保留状态供我查看。」如果智能体按要求设置，父任务应显示 50%。
 
