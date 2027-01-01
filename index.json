@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "title": {"en": "Timeline progress pies by hexin1997", "zh": "hexin1997 · 任务树实时圆饼"},
+  "metadata": {
+    "categories": {"ui": {"title": {"en": "Interface", "zh": "界面增强"}}},
+    "labels": {
+      "timeline": {"title": {"en": "Timeline", "zh": "时间线"}},
+      "planning": {"title": {"en": "Task planning", "zh": "任务规划"}}
+    }
+  },
+  "plugins": [
+    {
+      "name": "@local/timeline-pies",
+      "title": {"en": "Timeline progress pies", "zh": "任务树实时圆饼"},
+      "description": {
+        "en": "Guides agents to plan complex work in separate trees and reuse them for follow-ups. Adds progress rings, status icons, automatic folding and new-tree selection to Timeline.",
+        "zh": "引导智能体简单任务直接做、复杂任务独立建树、续办复用原树。为时间线增加进度圆环、状态图标、完成折叠和新树跟随。"
+      },
+      "icon": "docs/images/market-icon.png",
+      "author": "hexin1997",
+      "homepage": "https://github.com/hexin1997/dsh-timeline-pies#readme",
+      "repository": {"url": "https://github.com/hexin1997/dsh-timeline-pies"},
+      "metadata": {
+        "category": "ui",
+        "labels": ["timeline", "planning"],
+        "keywords": ["dsh-plugin", "deepseek-harness", "timeline", "task-tree", "task-planning", "progress", "任务树", "按需建树", "复杂任务", "任务规划", "进度条", "圆饼", "折叠", "时间线"]
+      },
+      "versions": [
+        {
+          "version": "1.7.1",
+          "publishTimestamp": 1798786646,
+          "source": {"type": "git", "url": "https://github.com/hexin1997/dsh-timeline-pies", "commit": "c30962bb8bee109532200407729e38b7f3586f20"}
+        }
+      ]
+    }
+  ]
+}
