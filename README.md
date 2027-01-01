@@ -4,6 +4,8 @@
 
 **[下载 v1.7.1 安装包](https://github.com/hexin1997/dsh-timeline-pies/releases/download/v1.7.1/local-timeline-pies-1.7.1.tgz)** · [安装步骤](#安装) · [所有版本](https://github.com/hexin1997/dsh-timeline-pies/releases) · [反馈问题](https://github.com/hexin1997/dsh-timeline-pies/issues)
 
+> ⭐ 如果这个插件让你的任务树更好读了，欢迎在[项目主页](https://github.com/hexin1997/dsh-timeline-pies)右上角点个 **Star**，让更多 DSH 用户发现它！
+
 这是一个独立的第三方插件，依赖 DSH 自带的「时间线 / Timeline」。除了调整显示，它还会给主智能体补充[何时建树的偏好](planning.md)。安装前可以先查看这段规则。
 
 ## 状态与进度一览
